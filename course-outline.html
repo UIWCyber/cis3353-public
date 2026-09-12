@@ -15,8 +15,10 @@
   TO PRINT: File > Print (or Cmd/Ctrl+P). Page breaks mirror the LaTeX \newpage
   layout. Choose "Letter", default margins are set via @page.
 
-  COURSE DATA: all course-specific values are in the marked blocks below -
-  search for "EDIT:" comments.
+  KIT TEMPLATE (course-creator templates/outline.template.html, synced to course/outline.template.html).
+  Built by course/build_outline.py from course/outline.data.json, the fragments in course/outline/,
+  the grading and policies in course/hub.data.json, and the schedule in course/hub-sessions.js, so the
+  hub and the outline cannot disagree. Edit the data, not this file.
 -->
 <style>
   :root{
@@ -188,13 +190,7 @@
   </table>
 
   <h1 class="section">1&ensp;Catalog Description</h1>
-  <!-- EDIT: must match the official catalog text -->
-  <p>Students will explore the threats and vulnerabilities inherent in computer systems and identify methods
-  of defending against these threats. Students will get hands-on experience with basic tools and techniques
-  used to protect a network and communications assets from cyber threats. The course provides an overview of
-  the concepts and common practices in the field of computer systems security, including business drivers,
-  physical and software security, assessment, fraud, cyber terrorism, information warfare, social engineering
-  and other related to computer network defense.</p>
+  <p>Students will explore the threats and vulnerabilities inherent in computer systems and identify methods of defending against these threats. Students will get hands-on experience with basic tools and techniques used to protect a network and communications assets from cyber threats. The course provides an overview of the concepts and common practices in the field of computer systems security, including business drivers, physical and software security, assessment, fraud, cyber terrorism, information warfare, social engineering and other related to computer network defense.</p>
 
 </div>
 
@@ -212,7 +208,6 @@
   <b>Cengage MindTap</b> online platform, accessed from our Canvas course. A semester-long team capstone
   project, hosted on GitHub, gives students the opportunity to build, attack, and defend a realistic
   environment of their own design.</p>
-
   <h1 class="section">3&ensp;Text and Reference Materials</h1>
   <ol>
     <li><b>Required textbook:</b> <em>CompTIA Security+ Guide to Network Security Fundamentals</em> by
@@ -224,17 +219,15 @@
     <li><b>Certification alignment:</b> the textbook and course content map to the CompTIA Security+ SY0-701
       exam objectives - <a href="https://www.comptia.org/certifications/security">https://www.comptia.org/certifications/security</a></li>
   </ol>
-
 </div>
 
 <!-- ================= PAGE 3 : schedule ================= -->
 <div class="page">
 
   <h1 class="section">4&ensp;Course Schedule</h1>
-  <p><em class="note">The schedule below is tentative and subject to change; changes will be announced through
-  Canvas. Classes meet Mondays and Wednesdays, 3:00–4:15 PM.</em></p>
+  <p><em class="note">The schedule below is tentative and subject to change; changes will be announced through Canvas. Classes meet Mondays and Wednesdays, 3:00–4:15 PM.</em></p>
 
-  <!-- EDIT: schedule (dates verified against the UIW Fall 2026 academic calendar) -->
+  <!-- generated from course/hub-sessions.js -->
   <table class="sched">
     <thead><tr><th style="text-align:center">Wk</th><th>Date</th><th>Topic</th><th>Comments</th></tr></thead>
     <tbody>
@@ -242,25 +235,25 @@
       <tr><td class="date">Aug 26</td><td>Module 1: Introduction to Information Security</td><td></td></tr>
 
       <tr class="wkstart"><td class="wk" rowspan="2">2</td><td class="date">Aug 31</td><td>Module 2: Pervasive Attack Surfaces</td><td></td></tr>
-      <tr><td class="date">Sep 02</td><td>Module 2: Attack Controls</td><td></td></tr>
+      <tr><td class="date">Sep 2</td><td>Module 2: Attack Controls</td><td></td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">3</td><td class="date">Sep 07</td><td><b class="noclass">No Class</b></td><td>Labor Day Holiday</td></tr>
-      <tr><td class="date">Sep 09</td><td>Module 3: Fundamentals of Cryptography</td><td></td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">3</td><td class="date">Sep 7</td><td><b class="noclass">No Class</b></td><td>Labor Day (UIW closed)</td></tr>
+      <tr><td class="date">Sep 9</td><td>Module 3: Fundamentals of Cryptography</td><td></td></tr>
 
       <tr class="wkstart"><td class="wk" rowspan="2">4</td><td class="date">Sep 14</td><td>Module 3: Cryptography (Cont.)</td><td>Census day</td></tr>
-      <tr><td class="date">Sep 16</td><td>Module 4: Advanced Cryptography</td><td><b>Capstone teams + proposal due</b></td></tr>
+      <tr><td class="date">Sep 16</td><td>Module 4: Advanced Cryptography</td><td>Capstone teams + proposal due</td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">5</td><td class="date">Sep 21</td><td><b>Group Project Day</b></td><td>Capstone team coordination</td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">5</td><td class="date">Sep 21</td><td><b>Group Project Day</b></td><td>Capstone team coordination with the instructor</td></tr>
       <tr><td class="date">Sep 23</td><td>Module 5: Endpoint Vulnerabilities</td><td></td></tr>
 
       <tr class="wkstart"><td class="wk" rowspan="2">6</td><td class="date">Sep 28</td><td>Module 5: Attacks and Defenses</td><td></td></tr>
       <tr><td class="date">Sep 30</td><td>Module 6: Mobile Device Security</td><td></td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">7</td><td class="date">Oct 05</td><td>Module 6: Embedded Device Security</td><td></td></tr>
-      <tr><td class="date">Oct 07</td><td>Module 7: Identity and Access Management (IAM)</td><td></td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">7</td><td class="date">Oct 5</td><td>Module 6: Embedded Device Security</td><td></td></tr>
+      <tr><td class="date">Oct 7</td><td>Module 7: Identity and Access Management (IAM)</td><td></td></tr>
 
       <tr class="wkstart"><td class="wk" rowspan="2">8</td><td class="date">Oct 12</td><td>Module 7: IAM (Cont.)</td><td></td></tr>
-      <tr><td class="date">Oct 14</td><td><b>Group Project Day</b></td><td>Capstone team coordination</td></tr>
+      <tr><td class="date">Oct 14</td><td><b>Group Project Day</b></td><td>Capstone team coordination with the instructor</td></tr>
 
       <tr class="wkstart"><td class="wk" rowspan="2">9</td><td class="date">Oct 19</td><td>Module 7: IAM (Cont.)</td><td></td></tr>
       <tr><td class="date">Oct 21</td><td>Module 8: Infrastructure Threats</td><td></td></tr>
@@ -268,22 +261,22 @@
       <tr class="wkstart"><td class="wk" rowspan="2">10</td><td class="date">Oct 26</td><td>Module 8: Security Monitoring</td><td></td></tr>
       <tr><td class="date">Oct 28</td><td>Module 9: Infrastructure Security</td><td></td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">11</td><td class="date">Nov 02</td><td>Module 9: Infrastructure Security (Cont.)</td><td></td></tr>
-      <tr><td class="date">Nov 04</td><td>Module 10: Wireless Network Attacks</td><td></td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">11</td><td class="date">Nov 2</td><td>Module 9: Infrastructure Security (Cont.)</td><td></td></tr>
+      <tr><td class="date">Nov 4</td><td>Module 10: Wireless Network Attacks</td><td></td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">12</td><td class="date">Nov 09</td><td>Module 10: Wireless Defenses</td><td></td></tr>
-      <tr><td class="date">Nov 11</td><td><b>Group Project Day</b></td><td>Capstone team coordination</td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">12</td><td class="date">Nov 9</td><td>Module 10: Wireless Defenses</td><td></td></tr>
+      <tr><td class="date">Nov 11</td><td><b>Group Project Day</b></td><td>Capstone team coordination with the instructor</td></tr>
 
       <tr class="wkstart"><td class="wk" rowspan="2">13</td><td class="date">Nov 16</td><td>Module 10: Wireless Security (Cont.)</td><td>Last day to drop</td></tr>
       <tr><td class="date">Nov 18</td><td>Final Project Prep</td><td></td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">14</td><td class="date">Nov 23</td><td><b>Group Project Day</b></td><td>Capstone team coordination</td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">14</td><td class="date">Nov 23</td><td><b>Group Project Day</b></td><td>Capstone team coordination with the instructor</td></tr>
       <tr><td class="date">Nov 25</td><td><b class="noclass">No Class</b></td><td>Thanksgiving break</td></tr>
 
-      <tr class="wkstart"><td class="wk" rowspan="2">15</td><td class="date">Nov 30</td><td class="exam">Capstone Project Presentations (Day 1)</td><td>Present in your scheduled slot</td></tr>
-      <tr><td class="date">Dec 02</td><td class="exam">Capstone Project Presentations (Day 2)</td><td>Present in your scheduled slot</td></tr>
+      <tr class="wkstart"><td class="wk" rowspan="2">15</td><td class="date">Nov 30</td><td>Capstone Project Presentations (Day 1)</td><td>Present in your scheduled slot</td></tr>
+      <tr><td class="date">Dec 2</td><td>Capstone Project Presentations (Day 2)</td><td>Present in your scheduled slot</td></tr>
 
-      <tr class="wkstart last"><td class="wk">16</td><td class="date">Dec 7–11</td><td class="exam">FINALS WEEK - no exam</td><td class="exam">Capstone final deliverables due (per Canvas)</td></tr>
+      <tr class="wkstart last"><td class="wk">16</td><td class="date">Dec 7–11</td><td>Finals week - no exam; capstone final deliverables due</td><td>Wiki final report, repo, and board due per Canvas</td></tr>
     </tbody>
   </table>
 
@@ -295,22 +288,20 @@
   <h1 class="section">5&ensp;Grading Activities, Criteria, and Guidelines</h1>
 
   <h2 class="subsection">5.1&ensp;Grading Distribution</h2>
-  <p>Your final grade is determined by hands-on labs and quizzes delivered through MindTap, attendance and
-  participation, and a semester-long team capstone project, weighted as follows:</p>
+  <p>Your final grade is determined by hands-on labs and quizzes delivered through MindTap, attendance and participation, and a semester-long team capstone project, weighted as follows:</p>
   <ul>
     <li><b>Hands-on Labs (MindTap via Canvas):</b> 35%</li>
     <li><b>Quizzes (MindTap via Canvas):</b> 20%</li>
-    <li><b>Attendance &amp; Participation:</b> 10%</li>
     <li><b>Capstone Project:</b> 35%, broken down as follows:
       <ul>
-        <li>Capstone Proposal: 1%</li>
+        <li>Capstone Proposal (approved by instructor): 1%</li>
         <li>Project Implementation (Build / Attack / Defend, tracked on GitHub): 15%</li>
-        <li>Final Presentation: 10%</li>
-        <li>GitHub Wiki Page (Final Report): 9%</li>
+        <li>Final Presentation (Week 15): 10%</li>
+        <li>GitHub Wiki Page - the final report: 9%</li>
       </ul>
     </li>
-    <li><em class="note">Note on presentations: failure to present during the scheduled Capstone Presentations
-    will result in an automatic 15% deduction from the team's total capstone grade.</em></li>
+    <li><b>Attendance &amp; Participation:</b> 10%</li>
+    <li><em class="note">Note on presentations: failure to present during the scheduled Capstone Presentations will result in an automatic 15% deduction from the team's total capstone grade.</em></li>
   </ul>
 
   <h2 class="subsection">5.2&ensp;Capstone Project Guidelines</h2>
@@ -349,7 +340,7 @@
     on the team components, without penalizing teammates who did the work.</li>
   </ul>
 
-  <h2 class="subsection">5.3&ensp;Labs and Quizzes on MindTap</h2>
+<h2 class="subsection">5.3&ensp;Labs and Quizzes on MindTap</h2>
   <ul>
     <li>All hands-on labs, quizzes, and reading are delivered through the Cengage MindTap platform, reached from
     the MindTap link in our Canvas course navigation. Work through each item on the MindTap Learning Path,
@@ -361,12 +352,9 @@
   <h2 class="subsection">5.4&ensp;Late Work and Make-up Policy</h2>
   <p>Deadlines are firm.</p>
   <ul>
-    <li><b>No late work is accepted.</b> Labs, quizzes, the capstone proposal and every capstone
-    deliverable are due at the stated time. After that, the grade for that item is zero.</li>
-    <li>This includes the capstone final deliverables: the Final Report (GitHub Wiki page), the GitHub
-    repository, the Project board and the final presentation.</li>
-    <li><b>Documented emergency?</b> Contact Dr. Parra <b>before</b> the deadline. Accommodations are
-    arranged in advance, not afterwards.</li>
+    <li><b>No late work is accepted.</b> Labs, quizzes, the capstone proposal and every capstone deliverable are due at the stated time. After that, the grade for that item is zero.</li>
+    <li>This includes the <b>capstone final deliverables</b>: the Final Report wiki, the GitHub repository, the Project board and the presentation.</li>
+    <li>Documented emergency? Contact Dr. Parra <b>before</b> the deadline. Accommodations are arranged in advance, not afterwards.</li>
   </ul>
 
   <h2 class="subsection">5.5&ensp;Academic Integrity</h2>
