@@ -89,10 +89,13 @@
 
   <div class="callout">
     One rubric for the whole capstone (35% of the course grade), one section per graded component:
-    Proposal 1%, Project Implementation 15%, Final Presentation 10%, GitHub Wiki Final Report 9%.
+    Capstone Proposal 1%, Project Implementation 12%, GitHub Repository 7%, Project Board 6%,
+    GitHub Wiki Final Report 4%, Final Presentation 5%.
     Within each section, criteria weights add to 100%. Pick a level for every criterion; the form
     converts each section score to its course points and totals everything automatically. Levels award
     0%, 10%, 30%, 60%, 80%, or 100% of a criterion's weight (so a 30% criterion offers 0 / 3 / 9 / 18 / 24 / 30).
+    The Final Presentation section is the one you do not fill in live: score it on the Capstone
+    Presentation Scoring sheet during the presentation, then carry its total here.
   </div>
 
   <div class="grid-2">
@@ -156,20 +159,32 @@
       ["Build-Attack-Defend plans", "System architecture plan (VMs, networks, firewalls, services), a threat-demonstration plan showing the attack before defenses, and a defense-and-verification plan naming the controls and how effectiveness is proven.", 30],
       ["Milestones and risks", "Four milestones with measurable done states, Sprint 1 planned with user stories and tasks, plus an honest starter risk-and-assumptions register.", 20]
     ]},
-    { id: "impl", title: "2. Project Implementation", pts: 15, criteria: [
+    { id: "impl", title: "2. Project Implementation", pts: 12, criteria: [
       ["Technical complexity and execution", "The fictional environment is built in VMs or virtual networks, the threat is demonstrated, and the defenses verifiably work. Strong work goes beyond the basics rather than stopping at a stock configuration.", 40],
-      ["GitHub repo and README", "Organized structure with a polished README front door. The Individual Contribution Summary Table is required at the bottom of the README: a missing table cannot score above Missing on this criterion.", 30],
-      ["Agile management", "The Project board tells the semester's real history: user stories with sub-tasks, and every issue carries a milestone and an iteration.", 30]
+      ["Defenses verified, not asserted", "Each control is shown working against the attack it was chosen for, with before-and-after evidence rather than a claim.", 35],
+      ["Residual risk stated honestly", "What the build still does not stop is named, with the compensating control or the reason it was accepted.", 25]
     ]},
-    { id: "pres", title: "3. Final Presentation", pts: 10, criteria: [
-      ["Technical demo", "A live demonstration showing the attack being blocked or a policy being enforced, not just described.", 40],
-      ["Content and architecture", "A clear account of what was built, which course modules were integrated, and an insightful walkthrough of the architecture.", 30],
-      ["Professionalism and Q&A", "Practiced and in time (10 to 15 minutes), every member speaks, and the team shows mastery under Q&A.", 30]
+    { id: "repo", title: "3. GitHub Repository", pts: 7, criteria: [
+      ["Repository structure and README", "Organized structure with a polished README front door: the mission, the environment built, and setup steps that work.", 30],
+      ["Commits stand behind the board", "Every completed board item has commits behind it, and the history shows the work happening across the semester rather than in the final fortnight.", 30],
+      ["Individual Contribution Summary Table", "Present at the bottom of the README, accurate, and matching the board. A missing table cannot score above Missing on this criterion.", 25],
+      ["Evidence stored where it is cited", "Screenshots, scan outputs, capture files and configuration exports live in the repository at the paths the wiki and the README point to.", 15]
     ]},
-    { id: "wiki", title: "4. GitHub Wiki Final Report", pts: 9, criteria: [
+    { id: "board", title: "4. Project Board", pts: 6, criteria: [
+      ["User stories with story points", "Work is written as user stories with sub-tasks and sized with story points before it starts. These are the points the Individual Contribution Summary Table reports, and the points that set each member's individual grade.", 35],
+      ["Planned across the semester", "Milestones and iterations show work moving through the board week by week. A board filled in near the deadline scores Missing however complete it looks on the day.", 35],
+      ["Assigned, current and complete", "Every item carries an assignee, a milestone and an iteration, and its status matches reality at grading time. Nothing substantial happened off the board.", 20],
+      ["Coordination is visible", "Issues carry the conversation: blockers raised, work handed over, decisions recorded where the team can find them again.", 10]
+    ]},
+    { id: "wiki", title: "5. GitHub Wiki Final Report", pts: 4, criteria: [
       ["Architecture and diagrams", "Architecture and data-flow diagrams that match the built environment, including trust boundaries and key services.", 40],
       ["Technical documentation", "A runbook complete enough to rebuild the environment from the wiki alone, explaining why each choice was made, with setup steps and test results.", 40],
       ["Wiki structure and navigation", "Sidebar, logical sections (Home, Architecture, Setup, Sprint Notes, Final Report), clean headings, and working links.", 20]
+    ]},
+    { id: "pres", title: "6. Final Presentation", pts: 5, criteria: [
+      ["Technical demo", "A live demonstration showing the attack being blocked or a policy being enforced, not just described.", 40],
+      ["Content and architecture", "A clear account of what was built, which course modules were integrated, and an insightful walkthrough of the architecture.", 30],
+      ["Professionalism and Q&A", "Practiced and in time (10 to 15 minutes), every member speaks, and the team shows mastery under Q&A.", 30]
     ]}
   ];
 
